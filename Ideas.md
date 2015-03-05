@@ -25,7 +25,7 @@
        * Show a sample of how to pull down an api through some basic Jquery actions.
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
-* Map based application
+* **Map based application**
   * Build a map application with google maps.
   * _Why?_ Really easy to build once someone understands json feeds and it provides a REALLY cool integration.
   * Example : Use google maps to map out your favorite places in Phoenix.
