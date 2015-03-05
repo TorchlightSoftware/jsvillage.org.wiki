@@ -24,17 +24,23 @@
        * Show a sample of how to pull down an api through some basic Jquery actions.
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
-* 
+
+
+### Mid-Month review?
+* Do we need a mid month review session?  
+* Just make yourself available at the library for a couple hours so that people could access you.
 
 ### More experienced members
 * Use the senior members the group as mentors to the new members to try to build something new.
 * Easy access to senior members in between meetups to allow people to help each other.
 
 ### The Presentation
-* You have 3 minutes to present what you built.
+* You have 3=5 minutes to present what you built.
+  * Keep this strictly time boxed.
+  * Stop people so that they don't go into 20 minute explanations.
 * Submit if you're going to present prior to the meeting.
 * Group votes online on the coolest item.
-* Can we get something for them?  Some kind of accolade or something?
+* Can we get something for them?  Some kind of accolade or something?  Maybe let them pick the next subject?  Or make them known on the group page or something.
 
 ### Links
 * API's
