@@ -32,6 +32,9 @@
 * **Random Generator**
   * Build a random text generator that allows the user to pick something really cool.
   * _Why?_ Easy to build, easy to implement but allows for a huge amount of variation and for really cool programs that they could make.
+* **Geolocation API**
+  * Utilize the Geolocation API for javascript to build something that allows users to find something that is cool nearby.  Use the GPS coordinates to pull from googles api
+  * _Why?_ More advanced but allows the user to access really simple features and then implement easy API pulls to quickly integrate to a 3rd party service. 
 
 ### Encouraging Teams
 * Give stretch goals for people working on teams.
