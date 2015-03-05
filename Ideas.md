@@ -29,7 +29,10 @@
   * Build a map application with google maps.
   * _Why?_ Really easy to build once someone understands json feeds and it provides a REALLY cool integration.
   * Example : Use google maps to map out your favorite places in Phoenix.
- 
+* **Random Generator**
+  * Build a random text generator that allows the user to pick something really cool.
+  * _Why?_ Easy to build, easy to implement but allows for a huge amount of variation and for really cool programs that they could make.
+
 ### Encouraging Teams
 * Give stretch goals for people working on teams.
 * Encourage team work by pairing people who are having a hard time.
