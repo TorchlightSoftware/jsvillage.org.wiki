@@ -35,7 +35,7 @@
 * Easy access to senior members in between meetups to allow people to help each other.
 
 ### The Presentation
-* You have 3=5 minutes to present what you built.
+* You have 3-5 minutes to present what you built.
   * Keep this strictly time boxed.
   * Stop people so that they don't go into 20 minute explanations.
 * Submit if you're going to present prior to the meeting.
