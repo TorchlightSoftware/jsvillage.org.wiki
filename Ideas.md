@@ -25,7 +25,7 @@
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
 
-### Seniors versus New People
+### More experienced members
 * Use the senior members the group as mentors to the new members to try to build something new.
 * Easy access to senior members in between meetups to allow people to help each other.
 
@@ -35,5 +35,7 @@
 * Group votes online on the coolest item.
 * Can we get something for them?  Some kind of accolade or something?
 
-Links
+### Links
+#### API's
 * https://www.mashape.com/
+* https://dev.twitter.com/rest/public
