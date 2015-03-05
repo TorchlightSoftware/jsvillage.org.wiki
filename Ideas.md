@@ -30,8 +30,11 @@
   * _Why?_ Really easy to build once someone understands json feeds and it provides a REALLY cool integration.
   * Example : Use google maps to map out your favorite places in Phoenix.
  
-
 ### Encouraging Teams
+* Give stretch goals for people working on teams.
+* Encourage team work by pairing people who are having a hard time.
+* Make sure its easy to see everyone's github pages.
+* Encourage open and active collaboration across projects.  **Goal isn't winning its building something awesome.**
 
 ### Mid-Month review?
 * Do we need a mid month review session?  
@@ -55,6 +58,9 @@ Can we find out if we can get some press, and have a blog article about the proc
 * AZTechBeat??
 * Other bloggers??
 * Twitter??
+
+### Goals
+* Get people to walk away saying, 'That month was awesome, I built something so awesome!'
 
 ### Links
 * API's
