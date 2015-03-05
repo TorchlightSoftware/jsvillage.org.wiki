@@ -9,21 +9,22 @@
 * An easy way to share their items – help them understand github.
 * Common theme on which to work on with other people.
 
-### Potential items
-* Calculators
+### Potential Projects
+* **Calculators**
   * _Why?_  Easy to build and teaches people basic events.
-* Clock
-  * _Why?_ A little more complex to build and requries using moment or date functions that help.
-* Information Dashboard
+* **Clock**
+  * _Why?_ A little more complex to build and requires using moment or date functions that help.  Could be a count down clock to something or a calendar type of thing.
+* **Information Dashboard**
   * _Why?_ Shows people something practical that they can build and show to others.  Useful in building something.
-* API integration
-  * Build something using another API
+* **API Widget**
+  * Build something using a publicly available API
   * _Why?_ Working with real data and understanding how to do API calls and manipulating it on the client side to build something cool on the screen.
   * Example : Use Mashape to build a cool widget.
      * What we would need 
        * Show a sample of how to pull down an api through some basic Jquery actions.
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
+* 
 
 ### More experienced members
 * Use the senior members the group as mentors to the new members to try to build something new.
