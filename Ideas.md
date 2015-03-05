@@ -36,12 +36,15 @@
 ### Encouraging Teams
 * Give stretch goals for people working on teams.
 * Encourage team work by pairing people who are having a hard time.
-* Make sure its easy to see everyone's github pages.
+* Make sure its easy to see everyone's Github pages.
 * Encourage open and active collaboration across projects.  **Goal isn't winning its building something awesome.**
+
+### How to Encourage more advanced features
+* Send out tutorials and items to users on things like Visual testing and functional testing and other fun things.
 
 ### Mid-Month review?
 * Do we need a mid month review session?  
-* Have a group of expierenced members able to sit at the library mid-month and answer any questions when people come in.
+* Have a group of experienced members able to sit at the library mid-month and answer any questions when people come in.
 
 ### More experienced members
 * Use the senior members the group as mentors to the new members to try to build something new.
