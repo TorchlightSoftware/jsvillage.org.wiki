@@ -35,6 +35,7 @@
 * **Geolocation API**
   * Utilize the Geolocation API for javascript to build something that allows users to find something that is cool nearby.  Use the GPS coordinates to pull from googles api
   * _Why?_ More advanced but allows the user to access really simple features and then implement easy API pulls to quickly integrate to a 3rd party service. 
+  * Example - Find a GPS signal from a users device and then check the google api for all the local movie theaters.  See if there are any movies playing in the next 20 minutes.
 
 ### Encouraging Teams
 * Give stretch goals for people working on teams.
