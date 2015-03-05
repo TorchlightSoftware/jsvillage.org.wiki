@@ -8,6 +8,7 @@
 * Some kind of basic layout or structure on which to build their concepts.
 * An easy way to share their items – help them understand github.
 * Common theme on which to work on with other people.
+* Prior to a project being rolled out to the group there should be a starter kit or starter tutorial they can use and feed off of.
 
 ### Potential Projects
 * **Calculators**
@@ -25,10 +26,9 @@
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
 
-
 ### Mid-Month review?
 * Do we need a mid month review session?  
-* Just make yourself available at the library for a couple hours so that people could access you.
+* Have a group of expierenced members able to sit at the library mid-month and answer any questions when people come in.
 
 ### More experienced members
 * Use the senior members the group as mentors to the new members to try to build something new.
