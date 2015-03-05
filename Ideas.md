@@ -1,8 +1,8 @@
 ### Process
 * Projects based on some common theme.
-* Give people a tool kit to be able to develop on it.
+* Give people a tool kit or set of things to be able to develop on it.
 * Able to present to the group and show the cool stuff they made.
-* Team building opportunities
+* Team building opportunities, you can do this alone or could work with a team. 
 
 ### Tools people need
 * Some kind of basic layout or structure on which to build their concepts.
@@ -26,6 +26,8 @@
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
 
+### Encouraging Teams
+
 ### Mid-Month review?
 * Do we need a mid month review session?  
 * Have a group of expierenced members able to sit at the library mid-month and answer any questions when people come in.
@@ -41,6 +43,13 @@
 * Submit if you're going to present prior to the meeting.
 * Group votes online on the coolest item.
 * Can we get something for them?  Some kind of accolade or something?  Maybe let them pick the next subject?  Or make them known on the group page or something.
+
+### Press?
+Can we find out if we can get some press, and have a blog article about the process and then get the winners posted on there each month?
+* AZ Tech Council??
+* AZTechBeat??
+* Other bloggers??
+* Twitter??
 
 ### Links
 * API's
