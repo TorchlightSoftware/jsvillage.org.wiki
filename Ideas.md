@@ -1,15 +1,15 @@
-Process
+### Process
 * Projects based on some common theme.
 * Give people a tool kit to be able to develop on it.
 * Able to present to the group and show the cool stuff they made.
 * Team building opportunities
 
-Tools people need
+### Tools people need
 * Some kind of basic layout or structure on which to build their concepts.
 * An easy way to share their items – help them understand github.
 * Common theme on which to work on with other people.
 
-Potential items
+### Potential items
 * Calculators
   * _Why?_  Easy to build and teaches people basic events.
 * Clock
@@ -24,6 +24,16 @@ Potential items
        * Show a sample of how to pull down an api through some basic Jquery actions.
        * Example of how to manipulate a basic array of data returned through an API.
        * Examples of what people could build and feed their ideas.
+
+### Seniors versus New People
+* Use the senior members the group as mentors to the new members to try to build something new.
+* Easy access to senior members in between meetups to allow people to help each other.
+
+### The Presentation
+* You have 3 minutes to present what you built.
+* Submit if you're going to present prior to the meeting.
+* Group votes online on the coolest item.
+* Can we get something for them?  Some kind of accolade or something?
 
 Links
 * https://www.mashape.com/
