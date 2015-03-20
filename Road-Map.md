@@ -1,15 +1,15 @@
-# Current State
-
-* static site
-* github pages
-* we would have to modify code or accept a pull request to add new 'creations'
-
 # Major Goals
 
 * provide a place to showcase creations
 * show off your portfolio, get noticed by employers
 * get feedback on how people are using your creations
 * find other people to collaborate with
+
+# Current State
+
+* static site
+* github pages
+* to add new creations we would have to modify code or accept a pull request
 
 # Feature Ideas
 
